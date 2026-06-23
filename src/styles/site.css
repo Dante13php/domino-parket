@@ -58,7 +58,7 @@
   border:none; cursor:pointer; color:var(--char-900); }
 
 .dp-mobile { position:fixed; inset:0; z-index:80; background:var(--paper); padding:1.4rem var(--container-pad);
-  display:flex; flex-direction:column; animation:dp-fade .3s var(--ease-out); }
+  display:flex; flex-direction:column; animation:dp-fade .3s var(--ease-out); overflow-y:auto; }
 .dp-mobile__head { display:flex; align-items:center; justify-content:space-between; margin-bottom:2rem; }
 .dp-mobile__links { display:flex; flex-direction:column; gap:.2rem; margin-bottom:auto; }
 .dp-mobile__links a { font-family:var(--font-serif); font-size:1.7rem; color:var(--char-800);

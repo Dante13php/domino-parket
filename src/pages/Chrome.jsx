@@ -24,6 +24,10 @@ export function Nav({ route, go, cartCount, onOpenCart }) {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
+  useEffect(() => {
+    document.body.style.overflow = open ? 'hidden' : '';
+    return () => { document.body.style.overflow = ''; };
+  }, [open]);
   const active = route === 'product' ? 'catalog' : route;
   return (
     <header className={'dp-nav' + (scrolled ? ' dp-nav--scrolled' : '')}>
