@@ -1,0 +1,38 @@
+:root {
+  --space-0:   0;
+  --space-1:   0.25rem;
+  --space-2:   0.5rem;
+  --space-3:   0.75rem;
+  --space-4:   1rem;
+  --space-5:   1.25rem;
+  --space-6:   1.5rem;
+  --space-7:   2rem;
+  --space-8:   2.5rem;
+  --space-9:   3rem;
+  --space-10:  4rem;
+  --space-11:  5rem;
+  --space-12:  6rem;
+  --space-13:  7.5rem;
+  --space-14:  10rem;
+  --space-15:  12.5rem;
+
+  --space-2xs: var(--space-1);
+  --space-xs:  var(--space-2);
+  --space-sm:  var(--space-3);
+  --space-md:  var(--space-4);
+  --space-lg:  var(--space-6);
+  --space-xl:  var(--space-7);
+  --space-2xl: var(--space-9);
+  --space-3xl: var(--space-10);
+  --space-4xl: var(--space-12);
+
+  --container-max:   1320px;
+  --container-wide:  1480px;
+  --container-text:  680px;
+  --container-pad:   clamp(1.25rem, 5vw, 4rem);
+  --gutter:          1.5rem;
+
+  --section-y:       clamp(5rem, 10vw, 10rem);
+  --section-y-sm:    clamp(3.5rem, 6vw, 6rem);
+  --section-y-lg:    clamp(6rem, 13vw, 13rem);
+}

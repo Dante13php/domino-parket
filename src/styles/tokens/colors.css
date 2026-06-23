@@ -1,0 +1,87 @@
+:root {
+  --paper:        #FBF9F4;
+  --ivory:        #FCFAF6;
+  --beige:        #F3ECE0;
+  --sand:         #EBE1D1;
+  --linen:        #E1D6C4;
+  --stone:        #D4C8B5;
+  --white:        #FFFFFF;
+
+  --oak-50:   #F2E8D8;
+  --oak-100:  #E8D8BF;
+  --oak-200:  #D8BF9A;
+  --oak-300:  #C5A276;
+  --oak-400:  #AE8657;
+  --oak-500:  #936C42;
+  --oak-600:  #755431;
+  --oak-700:  #573F24;
+  --oak-800:  #3B2B19;
+
+  --char-950: #1E1B17;
+  --char-900: #262320;
+  --char-800: #322E29;
+  --char-700: #45403A;
+  --char-600: #5B554C;
+  --char-500: #7C7567;
+  --char-400: #9E9587;
+  --char-300: #C1B8A9;
+  --char-200: #DED6C9;
+  --char-100: #EEE8DD;
+
+  --forest-900: #232E25;
+  --forest-800: #29362B;
+  --forest-700: #344539;
+  --forest-600: #415142;
+  --forest-500: #4F6451;
+  --forest-400: #6F8270;
+  --forest-300: #9CAD9C;
+  --forest-200: #C6D0C6;
+  --forest-100: #E3E9E3;
+
+  --clay-500:   #9C5A3E;
+  --clay-100:   #F0E0D6;
+  --amber-500:  #A87A2E;
+  --amber-100:  #F1E7CF;
+  --moss-500:   #4F6451;
+  --moss-100:   #E3E9E3;
+
+  --color-bg:            var(--paper);
+  --color-bg-secondary:  var(--beige);
+  --color-bg-tertiary:   var(--sand);
+  --color-bg-inverse:    var(--char-950);
+  --color-surface:       var(--white);
+  --color-surface-soft:  var(--ivory);
+  --color-surface-sunken: var(--beige);
+
+  --color-heading:       var(--char-950);
+  --color-text:          var(--char-900);
+  --color-text-secondary:var(--char-600);
+  --color-text-muted:    var(--char-500);
+  --color-text-faint:    var(--char-400);
+  --color-text-inverse:  var(--paper);
+  --color-text-on-accent:var(--paper);
+
+  --color-border:        rgba(38, 35, 32, 0.10);
+  --color-border-strong: rgba(38, 35, 32, 0.18);
+  --color-border-inverse:rgba(251, 249, 244, 0.16);
+  --color-divider:       var(--linen);
+
+  --color-primary:       var(--char-900);
+  --color-primary-hover: var(--char-950);
+  --color-on-primary:    var(--paper);
+  --color-accent:        var(--forest-500);
+  --color-accent-hover:  var(--forest-600);
+  --color-accent-soft:   var(--forest-100);
+  --color-accent-text:   var(--forest-700);
+  --color-oak:           var(--oak-500);
+  --color-oak-soft:      var(--oak-50);
+
+  --color-success:       var(--moss-500);
+  --color-success-soft:  var(--moss-100);
+  --color-warning:       var(--amber-500);
+  --color-warning-soft:  var(--amber-100);
+  --color-danger:        var(--clay-500);
+  --color-danger-soft:   var(--clay-100);
+
+  --color-ring:          rgba(79, 100, 81, 0.34);
+}

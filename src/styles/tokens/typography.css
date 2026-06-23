@@ -1,0 +1,47 @@
+:root {
+  --font-serif: 'Playfair Display', 'Times New Roman', Georgia, serif;
+  --font-sans:  'Manrope', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --font-display: var(--font-serif);
+  --font-body:    var(--font-sans);
+  --font-mono:    'SF Mono', ui-monospace, Menlo, Consolas, monospace;
+
+  --fw-light:    300;
+  --fw-regular:  400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+  --fw-black:    800;
+
+  --text-2xs:  0.6875rem;
+  --text-xs:   0.75rem;
+  --text-sm:   0.875rem;
+  --text-base: 1rem;
+  --text-md:   1.125rem;
+  --text-lg:   1.25rem;
+  --text-xl:   1.5rem;
+  --text-2xl:  1.875rem;
+  --text-3xl:  2.25rem;
+
+  --display-xs: clamp(2rem, 3.4vw, 2.75rem);
+  --display-sm: clamp(2.5rem, 4.4vw, 3.5rem);
+  --display-md: clamp(3rem, 6vw, 5rem);
+  --display-lg: clamp(3.5rem, 8vw, 6.5rem);
+  --display-xl: clamp(4rem, 11vw, 9rem);
+
+  --leading-none:    1;
+  --leading-tight:   1.08;
+  --leading-snug:    1.2;
+  --leading-normal:  1.5;
+  --leading-relaxed: 1.66;
+
+  --tracking-tighter: -0.03em;
+  --tracking-tight:   -0.018em;
+  --tracking-normal:  0em;
+  --tracking-wide:    0.04em;
+  --tracking-wider:   0.12em;
+  --tracking-widest:  0.24em;
+
+  --eyebrow-size:     var(--text-xs);
+  --eyebrow-tracking: var(--tracking-widest);
+  --eyebrow-weight:   var(--fw-semibold);
+}
