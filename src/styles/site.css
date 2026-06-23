@@ -429,6 +429,10 @@ form .dp-input, form .dp-textarea, form .dp-select { margin-bottom:1.1rem; }
 .dp-drawer__done p { color:var(--color-text-secondary); line-height:1.6; }
 
 /* ---- RESPONSIVE ---- */
+@media (max-width:900px){
+  .dp-nav__links,.dp-nav__cta{display:none}
+  .dp-nav__burger{display:grid}
+}
 @media (max-width:1080px){
   .dp-grid-4{grid-template-columns:repeat(2,1fr)}
   .dp-types{grid-template-columns:repeat(2,1fr)}
@@ -449,8 +453,6 @@ form .dp-input, form .dp-textarea, form .dp-select { margin-bottom:1.1rem; }
   .dp-rsummary__score{padding-right:0; padding-bottom:1.4rem; border-right:none; border-bottom:1px solid var(--color-border)}
 }
 @media (max-width:720px){
-  .dp-nav__links,.dp-nav__cta{display:none}
-  .dp-nav__burger{display:grid}
   .dp-grid-4,.dp-grid-3,.dp-types,.dp-quotes,.dp-trust__grid{grid-template-columns:1fr}
   .dp-trust__cell{border-left:none; border-top:1px solid rgba(251,249,244,.1)}
   .dp-trust__cell:first-child{border-top:none}

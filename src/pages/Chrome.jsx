@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { Logo } from '../components/brand/Logo.jsx';
 import { Button } from '../components/buttons/Button.jsx';
 import { IconButton } from '../components/buttons/IconButton.jsx';
@@ -30,28 +31,30 @@ export function Nav({ route, go, cartCount, onOpenCart }) {
   }, [open]);
   const active = route === 'product' ? 'catalog' : route;
   return (
-    <header className={'dp-nav' + (scrolled ? ' dp-nav--scrolled' : '')}>
-      <Container wide style={{ display: 'flex', alignItems: 'center', gap: '1.5rem', height: 76 }}>
-        <a href="#" onClick={(e) => { e.preventDefault(); go('home'); }} style={{ marginRight: 'auto' }}>
-          <Logo size="sm" />
-        </a>
-        <nav className="dp-nav__links">
-          {NAV.map((n) => (
-            <a key={n.id} href="#" onClick={(e) => { e.preventDefault(); go(n.id); }}
-              className={'dp-nav__link' + (active === n.id ? ' is-active' : '')}>{n.label}</a>
-          ))}
-        </nav>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
-          <IconButton label="Търсене" variant="ghost"><Icon name="search" size={19} /></IconButton>
-          <button className="dp-nav__cart" onClick={onOpenCart} aria-label="Количка за запитване">
-            <Icon name="bag" size={19} />
-            {cartCount > 0 && <span className="dp-nav__count">{cartCount}</span>}
-          </button>
-          <div className="dp-nav__cta"><Button variant="primary" size="sm" onClick={() => go('contact')}>Консултация</Button></div>
-          <button className="dp-nav__burger" onClick={() => setOpen(true)} aria-label="Меню"><Icon name="menu" /></button>
-        </div>
-      </Container>
-      {open && (
+    <>
+      <header className={'dp-nav' + (scrolled ? ' dp-nav--scrolled' : '')}>
+        <Container wide style={{ display: 'flex', alignItems: 'center', gap: '1.5rem', height: 76 }}>
+          <a href="#" onClick={(e) => { e.preventDefault(); go('home'); }} style={{ marginRight: 'auto' }}>
+            <Logo size="sm" />
+          </a>
+          <nav className="dp-nav__links">
+            {NAV.map((n) => (
+              <a key={n.id} href="#" onClick={(e) => { e.preventDefault(); go(n.id); }}
+                className={'dp-nav__link' + (active === n.id ? ' is-active' : '')}>{n.label}</a>
+            ))}
+          </nav>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+            <IconButton label="Търсене" variant="ghost"><Icon name="search" size={19} /></IconButton>
+            <button className="dp-nav__cart" onClick={onOpenCart} aria-label="Количка за запитване">
+              <Icon name="bag" size={19} />
+              {cartCount > 0 && <span className="dp-nav__count">{cartCount}</span>}
+            </button>
+            <div className="dp-nav__cta"><Button variant="primary" size="sm" onClick={() => go('contact')}>Консултация</Button></div>
+            <button className="dp-nav__burger" onClick={() => setOpen(true)} aria-label="Меню"><Icon name="menu" /></button>
+          </div>
+        </Container>
+      </header>
+      {open && createPortal(
         <div className="dp-mobile" role="dialog">
           <div className="dp-mobile__head">
             <Logo size="sm" />
@@ -64,9 +67,10 @@ export function Nav({ route, go, cartCount, onOpenCart }) {
             ))}
           </nav>
           <Button variant="primary" fullWidth onClick={() => { setOpen(false); go('contact'); }}>Безплатна консултация</Button>
-        </div>
+        </div>,
+        document.body
       )}
-    </header>
+    </>
   );
 }
 
