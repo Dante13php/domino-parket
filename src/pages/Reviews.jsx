@@ -31,12 +31,12 @@ function ReviewsSummary({ stats }) {
   );
 }
 
-function ReviewsHero({ stats }) {
+function ReviewsHero({ stats, go }) {
   return (
     <section className="dp-page__hero">
       <Container wide>
         <div className="dp-crumbs" data-reveal>
-          <a href="#" onClick={(e) => e.preventDefault()}>Начало</a>
+          <a href="#" onClick={(e) => { e.preventDefault(); go('home'); }}>Начало</a>
           <Icon name="chevron-right" size={14} />
           <span>Отзиви</span>
         </div>
@@ -130,7 +130,7 @@ export function ReviewsScreen({ go }) {
   const ref = useReveal();
   return (
     <main ref={ref}>
-      <ReviewsHero stats={reviewStats} />
+      <ReviewsHero stats={reviewStats} go={go} />
       <ReviewList />
       <ReviewsCTA go={go} />
     </main>
